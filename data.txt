@@ -1,0 +1,14 @@
+Oriental University is located in Indore.
+
+Courses:
+BTech
+BCA
+MCA
+MBA
+BBA
+
+Hostel fee is 65000 yearly.
+
+Highest package is 72 LPA.
+
+University has library, hostel, sports and labs.
