@@ -1,14 +1,851 @@
-Oriental University is located in Indore.
+================================================================================
+ORIENTAL UNIVERSITY INDORE - COMPREHENSIVE DATA FILE
+For: College FAQ Chatbot (Major Project)
+Last Updated: May 2026
+Sources: CollegeDunia, Careers360, Shiksha, CollegeBatch, CollegeDekho, Vedantu
+================================================================================
 
-Courses:
-BTech
-BCA
-MCA
-MBA
-BBA
+--------------------------------------------------------------------------------
+SECTION 1: BASIC INFORMATION
+--------------------------------------------------------------------------------
 
-Hostel fee is 65000 yearly.
+College Name: Oriental University Indore
 
-Highest package is 72 LPA.
+About College:
+Oriental University is located in Indore, Madhya Pradesh.
+It offers courses like BTech, MBA, BCA, MCA, BCom, and more.
+The university provides hostel, placement, scholarship, and library facilities.
 
-University has library, hostel, sports and labs.
+Full Name: Oriental University, Indore (OU Indore / OUI)
+Type: State Private University (First self-financed private university in Indore)
+Established: 2011
+Founded By: Devi Shakuntala Thakral Charitable Foundation
+Owner/Chancellor: Dr. K. L. Thakral
+Group: Oriental Group
+Campus Area: 77 Acres
+Website: https://oui.edu.in
+Admission Portal: https://admission.oui.edu.in
+Contact Number (Admission): 8828912891
+Email: (Contact via official website)
+Admission Start Month: March (every year)
+Current Session: 2026-27 (Admissions Open)
+
+
+
+Address:
+  Gate No. 1, Sanwer Road,
+  Jakhya, Opposite Revati Range (Rewati Range),
+  Indore, Madhya Pradesh - 453555, India
+
+Campus Location Notes:
+  - Located on Sanwer Road / Rau-Pithampur Road
+  - Approximately 15 km from Indore city centre
+  - 12 km from Indore Junction Railway Station
+  - 13 km from Indore Airport (Devi Ahilya Bai Holkar Airport)
+  - Campus is outside the main city (students note markets/essentials are a bit far)
+
+ISO Certification: ISO 9001:2008
+Campus Architecture: Designed by M/S Hafeez Contractors, Mumbai
+
+--------------------------------------------------------------------------------
+SECTION 2: APPROVALS & ACCREDITATIONS
+--------------------------------------------------------------------------------
+
+UGC: University Grants Commission - Approved
+AICTE: All India Council for Technical Education - Approved
+PCI: Pharmacy Council of India - Approved
+BCI: Bar Council of India - Approved
+NCTE: National Council for Teacher Education - Approved
+AIU: Association of Indian Universities - Member
+MPPURC: Madhya Pradesh Private University Regulatory Commission - Approved
+ISO: ISO 9001:2008 Certified
+NBA: NBA Accredited (select programs)
+NAAC: NAAC A+ Accreditation (as per recent listings)
+
+--------------------------------------------------------------------------------
+SECTION 3: RANKINGS
+--------------------------------------------------------------------------------
+
+IIRF 2024:
+  - State Rank: 2
+  - Zone Rank: 2
+  - National Rank: 36 (New Age Private Universities)
+  - National Rank: 57 (New Age Private University category - alternate listing)
+
+India Today 2024:
+  - Rank 2 in Indore
+  - Rank 6 in Madhya Pradesh
+  - National Rank: 58 (Top General Private Universities)
+
+India Today-MDRA 2023:
+  - Ranked 2nd
+
+IIRF 2023:
+  - State Rank: 2, Zone Rank: 2, National Rank: 38
+
+NIRF 2024:
+  - Median UG Salary Package: INR 3,20,000 per annum
+  - Median PG Salary Package: INR 4,00,000 per annum
+
+--------------------------------------------------------------------------------
+SECTION 4: STUDENT & FACULTY STATISTICS
+--------------------------------------------------------------------------------
+
+Total Courses Offered: 151+ courses
+Student Population: ~3,450 students
+Faculty Strength: 200+ members
+Student-to-Faculty Ratio: 1:30 (approx.)
+Average Class Size: 30 students
+Students from Outside MP: ~11%
+Total Scholarship Worth: INR 6 Crores (offered annually)
+
+--------------------------------------------------------------------------------
+SECTION 5: SCHOOLS / DEPARTMENTS / FACULTIES
+--------------------------------------------------------------------------------
+
+1. School/Faculty of Engineering & Technology
+   - B.Tech, M.Tech programs
+
+2. School/Faculty of Management
+   - BBA, MBA, PGDM programs
+
+3. School/Faculty of Pharmacy
+   - B.Pharm, M.Pharm programs (PCI approved)
+
+4. School/Faculty of Law (Oriental School of Law)
+   - BA LLB (Hons.), BBA LLB (Hons.), LLB, LLM (BCI approved)
+
+5. School/Faculty of Science
+   - B.Sc., M.Sc. programs
+
+6. School/Faculty of Computer Applications
+   - BCA, MCA programs
+
+7. School/Faculty of Agriculture
+   - B.Sc. Agriculture, M.Sc. Agriculture programs
+
+8. School/Faculty of Education
+   - B.Ed., M.Ed. (NCTE approved)
+
+9. School/Faculty of Commerce
+   - B.Com, B.Com (Hons.), M.Com
+
+10. School/Faculty of Arts & Humanities
+    - BA, MA programs
+
+11. School/Faculty of Library & Information Science
+    - B.Lib.I.Sc., M.Lib.I.Sc.
+
+12. School/Faculty of Journalism & Mass Communication
+    - BJMC, MJMC programs
+
+13. School/Faculty of Social Work
+    - BSW, MSW programs
+
+14. School/Faculty of Design
+    - B.Des programs
+
+15. School/Faculty of Paramedical Sciences
+    - BPT (Bachelor of Physiotherapy), B.Sc. Radiology, B.Sc. Forensic Science, etc.
+
+--------------------------------------------------------------------------------
+SECTION 6: COURSES OFFERED - UNDERGRADUATE (UG)
+--------------------------------------------------------------------------------
+
+--- ENGINEERING ---
+B.Tech (Bachelor of Technology) - 4 Years
+  Specializations (13+):
+  1. Computer Science and Engineering (CSE)
+  2. CSE with Artificial Intelligence & Machine Learning (AI-ML) [in collaboration with HCL Tech]
+  3. CSE with Data Science
+  4. CSE with Cyber Security
+  5. Information Technology (IT)
+  6. Electronics & Communication Engineering (ECE)
+  7. Electrical Engineering (EE)
+  8. Electrical Vehicle Technology
+  9. Civil Engineering (CE)
+  10. Mechanical Engineering (ME)
+  Total Fee: INR 1.80 Lakhs – 3.63 Lakhs (4 years)
+  Annual Fee: INR 45,000 – 90,000 per year
+  B.Tech CSE Fee: INR 75,000/year | Total: INR 3 Lakhs
+  B.Tech AI-ML Fee: INR 3.63 Lakhs (total)
+  Eligibility: 10+2 with PCM, minimum 45% marks aggregate
+  Entrance Exams Accepted: JEE Main
+  Intake (BTech total): 480 seats
+  Lateral Entry (B.Tech-LE): Available for Diploma holders (direct 2nd year)
+
+B.E. (Bachelor of Engineering) - 4 Years
+  Available in: Mechanical Engineering, Civil Engineering, etc.
+
+--- MANAGEMENT ---
+BBA (Bachelor of Business Administration) - 3 Years
+  Annual Fee: INR 40,000 – 70,000 | Total: INR 2,10,000
+  Eligibility: 10+2 (any stream), minimum 40% marks
+
+BBA LLB (Hons.) - 5 Years Integrated
+  Available at Oriental School of Law
+
+--- PHARMACY ---
+B.Pharm (Bachelor of Pharmacy) - 4 Years
+  Total Fee: INR 3.40 Lakhs (Regular)
+  Annual Fee: Up to INR 85,000
+  Lateral Entry (B.Pharm-LE): 3 Years (for Diploma holders)
+  Eligibility: 10+2 with PCB, minimum 45% marks
+
+--- SCIENCE ---
+B.Sc. (Bachelor of Science) - 3 Years
+  Total Fee: INR 82,500 – 6.43 Lakhs
+  Annual Fee: INR 27,500 – 1,60,000
+  Specializations:
+  1. Computer Science
+  2. Physics / Chemistry / Biology / Mathematics
+  3. Forensic Sciences (Total Fee: INR 1.23 Lakhs)
+  4. Radiology (Total Fee: INR 4.83 Lakhs)
+  5. Multimedia Animation & Design
+  6. Agriculture
+  7. Horticulture
+  8. Microbiology
+
+B.Sc. (Hons.) - Available in Agriculture and other streams
+
+--- COMPUTER APPLICATIONS ---
+BCA (Bachelor of Computer Applications) - 3 Years
+  Specializations:
+  1. BCA with Artificial Intelligence & Data Analytics (AIDA)
+  Annual Fee: ~INR 45,000 per year
+  Eligibility: 10+2 (any stream), minimum 45% marks
+
+--- LAW ---
+BA LLB (Hons.) - 5 Years Integrated (BCI Approved)
+  Structure: 3 years Arts + 2 years Law
+  Subjects: Political Science, Sociology, History, Economics + Labor Laws,
+            International Laws, Administrative Laws, Patent Laws,
+            Corporate Laws, Criminal Laws
+  Entrance: CLAT accepted
+
+LLB (Hons.) - 3 Years
+  Eligibility: Graduation in any discipline
+
+--- COMMERCE ---
+B.Com (Bachelor of Commerce) - 3 Years
+B.Com (Hons.) - 3 Years
+
+--- ARTS & HUMANITIES ---
+BA (Bachelor of Arts) - 3 Years
+  Annual Fee: INR 20,000 (approx.)
+
+--- EDUCATION ---
+B.Ed. (Bachelor of Education) - 2 Years (Full Time / Part Time)
+  Total Fee: INR 92,500 – 1,40,000
+  NCTE Approved
+
+BA B.Ed. (Integrated) - 4 Years
+
+--- JOURNALISM & MASS COMMUNICATION ---
+BJMC (Bachelor of Journalism & Mass Communication) - 3 Years (6 Semesters)
+  Eligibility: 10+2 (any stream), minimum 50% marks
+  Career Options: Journalist, TV Correspondent, RJ, News Analyst, Columnist
+
+--- LIBRARY SCIENCE ---
+B.Lib.I.Sc. (Bachelor of Library & Information Science)
+  Career Options: Information Analyst, Librarian, Library Officer, Documentation Officer
+
+--- SOCIAL WORK ---
+BSW (Bachelor of Social Work)
+
+--- DESIGN ---
+B.Des (Bachelor of Design) - 4 Years
+  Multiple specializations available
+  Includes Moot Court and specialized studios for design/animation
+
+--- PHYSIOTHERAPY ---
+BPT (Bachelor of Physiotherapy) - Fee details available at university
+
+--- DIPLOMA (After 10th) ---
+Diploma in Computer Science & Engineering
+Diploma in Electronics & Communication Engineering
+Diploma in Mechanical Engineering
+
+--------------------------------------------------------------------------------
+SECTION 7: COURSES OFFERED - POSTGRADUATE (PG)
+--------------------------------------------------------------------------------
+
+--- ENGINEERING ---
+M.Tech (Master of Technology) - 2 Years
+  Annual Fee: INR 35,000 – 70,000 | Total: INR 35,000 – 70,000 per annum
+  Specializations:
+  1. Computer Science and Engineering
+  2. Electronics & Communication Engineering
+  3. Information Technology
+  4. Mechanical Engineering (Thermal Engineering)
+  5. Civil Engineering (Structural Engineering)
+  Eligibility: B.Tech/BE with minimum 50% marks
+
+--- MANAGEMENT ---
+MBA (Master of Business Administration) - 2 Years
+  Annual Fee: INR 42,000 – 90,000 | Total: INR 84,000 – 1,80,000
+  Specializations:
+  1. Finance
+  2. Human Resources (HR)
+  3. Marketing
+  4. Data Analytics & Data Visualization
+  5. Financial Markets
+  6. Investment Banking
+  7. Global Business
+  8. Logistics and Supply Chain Management
+  9. Fintech
+  Entrance Exams Accepted: CAT, MAT
+
+PGDM (Post Graduate Diploma in Management)
+
+--- PHARMACY ---
+M.Pharm (Masters of Pharmacy) - 2 Years
+  Annual Fee: Up to INR 90,000
+  Specialization: Pharmaceutical Chemistry and others
+
+--- SCIENCE ---
+M.Sc. (Master of Science) - 2 Years
+  Annual Fee: INR 32,500 – 4.83 Lakhs
+  Specializations: Computer Science, Physics, Chemistry, Biology, Agriculture, etc.
+
+--- COMPUTER APPLICATIONS ---
+MCA (Master of Computer Applications) - 2 Years
+
+--- LAW ---
+LLM (Master of Law) - 2 Years
+  Entrance: CLAT PG accepted
+
+--- COMMERCE ---
+M.Com (Master of Commerce) - 2 Years
+  Annual Fee: INR 25,000 (approx.)
+
+--- ARTS ---
+MA (Master of Arts)
+
+--- EDUCATION ---
+M.Ed. (Master of Education)
+
+--- LIBRARY SCIENCE ---
+M.Lib.I.Sc. (Master of Library & Information Science)
+
+--- JOURNALISM ---
+MJMC (Master of Journalism & Mass Communication)
+
+--- SOCIAL WORK ---
+MSW (Master of Social Work)
+
+--- PHILOSOPHY ---
+M.Phil (Master of Philosophy)
+
+--------------------------------------------------------------------------------
+SECTION 8: DOCTORAL PROGRAMS (Ph.D.)
+--------------------------------------------------------------------------------
+
+Ph.D. - 3 Years minimum
+  Total Fee: INR 3.03 Lakhs
+  Available in Disciplines: Management, Pharmacy, Engineering, Science, Law,
+                            Commerce, Education, and more
+  Eligibility: Master's degree in relevant field with minimum 50% marks
+  Entrance: DET (Doctoral Entrance Test) conducted by university
+  Exemptions: UGC/CSIR-NET, GATE, SLET, GPAT qualified candidates are
+              exempted from DET and go directly to interview stage
+  DET 2025 was held: February 9, 2025 (11:30 AM – 1:10 PM)
+
+M.Phil (Master of Philosophy) - Also available
+
+--------------------------------------------------------------------------------
+SECTION 9: FEE STRUCTURE SUMMARY (2025-26 / 2026-27)
+--------------------------------------------------------------------------------
+
+UNDERGRADUATE FEES:
+  B.Tech (CSE/AI-ML): INR 75,000/year | Total: INR 3 – 3.63 Lakhs
+  B.Tech (Other branches): INR 45,000 – 60,000/year | Total: INR 1.80 – 2.40 Lakhs
+  B.Pharm: INR 85,000/year | Total: INR 3.40 Lakhs
+  B.Sc. (General): INR 27,500 – 55,000/year
+  B.Sc. (Forensic Sciences): Total INR 1.23 Lakhs
+  B.Sc. (Radiology): Total INR 4.83 Lakhs
+  BBA: INR 70,000/year | Total: INR 2.10 Lakhs
+  BCA: INR 45,000/year (approx.)
+  BA: INR 20,000/year (approx.)
+  B.Com: INR 25,000/year (approx.)
+  B.Ed.: Total INR 92,500 – 1.40 Lakhs
+  BA LLB (Hons.) 5-Year Integrated: Details at university
+
+POSTGRADUATE FEES:
+  MBA: INR 42,000 – 90,000/year | Total INR 84,000 – 1,80,000
+  M.Tech: INR 35,000 – 70,000/year
+  M.Pharm: Up to INR 90,000/year
+  M.Sc.: INR 32,500 – 4.83 Lakhs total
+  M.Com: INR 25,000/year (approx.)
+  MCA: ~INR 50,000/year (approx.)
+
+DOCTORAL FEES:
+  Ph.D.: Total INR 3.03 Lakhs (3 years)
+
+ONE-TIME / OTHER FEES:
+  Registration Fee: INR 2,500 (one-time)
+  Hostel Fee: INR 65,000 – 75,000 per year
+    - 3-Seater Room: ~INR 67,000/year
+    - Double Sharing: Higher rate
+    - Single Room: Premium rate
+  Transport Fee (within Indore): INR 15,000/year
+  Transport Fee (Ujjain/Depalpur/Dewas): INR 17,000/year
+  Exam Fee: ~INR 5,000 per year
+
+REFUND POLICY (UGC 5-tier):
+  - Withdrawal 15-30 days before Aug 14: 95% refund
+  - Less than 15 days before Aug 14: 90% refund
+  - Up to 15 days after Aug 14: 80% refund
+  - 16-30 days after Aug 14: 50% refund
+  - Beyond 30 days after Aug 14: 0% refund
+  (Aug 14 = last admission date for current session)
+
+--------------------------------------------------------------------------------
+SECTION 10: ADMISSION PROCESS
+--------------------------------------------------------------------------------
+
+GENERAL PROCESS:
+  Step 1: Visit oui.edu.in or admission.oui.edu.in
+  Step 2: Create an account and fill in personal + academic details
+  Step 3: Fill the Common Application Form (also available physically at admission office)
+  Step 4: Upload/submit required documents with application fee
+  Step 5: Shortlisted based on entrance exam score or qualifying exam performance
+  Step 6: Appear for counselling rounds (multiple phases)
+  Step 7: Pay admission fee and complete document verification for seat confirmation
+
+PROGRAM-SPECIFIC ADMISSION:
+  B.Tech: JEE Main score based; 45%+ in 10+2 with PCM
+  MBA: CAT / MAT score based; graduation in any discipline
+  LLB/BA LLB: CLAT UG score based
+  LLM: CLAT PG score based
+  B.Pharm: 45%+ in 10+2 with PCB/PCM
+  Ph.D.: DET (Doctoral Entrance Test) OR exemption via NET/GATE/SLET/GPAT
+  BCA/BBA/BA/B.Com: Merit-based; 10+2 with 40-50% marks
+  B.Ed.: Graduation required; NCTE norms apply
+
+ENTRANCE EXAMS ACCEPTED:
+  JEE Main (B.Tech)
+  CLAT (Law programs)
+  CAT (MBA)
+  MAT (MBA)
+  GATE (M.Tech)
+  CUET
+  UCEED (Design programs)
+  CET, PET (State level)
+  CBSE 10th/12th and MPBSE 10th/12th scores (merit-based)
+  GPAT (Pharmacy PG)
+  UGC-NET/CSIR-NET (Ph.D. exemption)
+
+REQUIRED DOCUMENTS AT ADMISSION:
+  - Class 10th Marksheet & Certificate (2 sets of photocopies)
+  - Class 12th Marksheet & Certificate (2 sets of photocopies)
+  - Graduation Marksheet & Certificate (for PG admission)
+  - Migration Certificate / Transfer Certificate
+  - Valid National ID: Voter ID / Driving License / PAN Card / Aadhaar Card / Bank Passbook (2 copies)
+  - Entrance Exam Scorecard (JEE/CLAT/CAT/MAT etc. – whichever applicable)
+  - Category Certificate (SC/ST/OBC – if applicable)
+  - Passport-size photographs
+  - Statement of Purpose (for Ph.D.)
+  - Letters of Recommendation (if required by program)
+
+SEAT RESERVATIONS:
+  SC/ST/OBC: As per Madhya Pradesh State Government norms
+  Documents required: Category certificate at time of admission
+
+LATERAL ENTRY:
+  B.Tech-LE: For Diploma holders – direct 2nd year admission
+  B.Pharm-LE: For Pharmacy Diploma holders – 3-year program (direct 2nd year)
+
+--------------------------------------------------------------------------------
+SECTION 11: SCHOLARSHIPS
+--------------------------------------------------------------------------------
+
+1. OU-ASPIRE Merit-Based Scholarship:
+   - Merit-based annual tuition fee rebate
+   - Applicable for FULL duration of the program (not just first year)
+   - Based on % score in 12th Class qualifying exam
+   - Students applying in Early Bird Round I (70%+ in Class 12) get maximum discount
+   - Example: B.Sc. (Hons.) Agriculture student with 90%+ in Class 12 pays reduced annual fee of INR 57,500
+   - Extra 5% Annual Rebate for:
+     * Girl child
+     * EWS (Economically Weaker Section) candidates
+     * PWD (Persons with Disability)
+     * BPL (Below Poverty Line)
+     * Single parent's child
+     * National-level sports players
+     * OGI Employee/Alumni ward
+     * State/Central Armed Forces ward
+   (Subject to max 10% seats; not applicable on B.Ed. & M.Ed.)
+   
+2. Sports Quota Scholarship
+3. Merit-cum-Means Minority Scholarship
+4. Scholarship for COVID Warriors & Single Parents
+5. Government of MP Scholarships:
+   - OBC Scholarship (income-based eligibility by MP Govt.)
+   - SC/ST Scholarship (by MP Govt.)
+6. EWS Special Rebate
+
+Note: EWS category currently does NOT get extra discount beyond the standard EWS rebate (as per one student review). OBC and SC categories get additional benefits.
+
+Total Annual Scholarship Pool: INR 6 Crores
+
+HOW TO AVAIL:
+  - Apply via OU-ASPIRE scholarship portal
+  - Merit-based: automatically calculated at time of admission based on Class 12 %
+  - Government scholarships: apply separately with income/category certificates
+
+--------------------------------------------------------------------------------
+SECTION 12: CAMPUS INFRASTRUCTURE & FACILITIES
+--------------------------------------------------------------------------------
+
+CLASSROOMS:
+  - Air-conditioned classrooms
+  - Projectors in every classroom
+  - Digital teaching tools / Smart boards
+  - Spacious seating arrangements
+  - Modern teaching aids
+
+LABORATORIES:
+  - Department-wise specialized labs
+  - Engineering and Science labs for regular practicals
+  - Computer laboratories (large)
+  - Modern lab equipment with Internet access
+  - Moot court (for Law students)
+  - Specialized studios for Design & Animation
+
+LIBRARY:
+  - Central library with ~42,000 books and 35,000+ titles
+  - Access to print journals
+  - Online databases: IEEE, EBSCO, Manupatra
+  - Automated library system
+  - Wi-Fi-enabled reading areas
+  - E-library access
+
+HOSTEL:
+  - Separate hostels for Boys and Girls (within campus)
+  - Capacity: ~1,500 students total
+  - Room types: Single, Double, Triple sharing
+  - Furniture: Almirah, chair, study table per occupant
+  - Continuous electricity supply
+  - Wi-Fi available (primarily ground floor / first floor – students note limited coverage in upper floors)
+  - Routine hygiene and safety upkeep
+  - Hostel mess: 4 meals a day (Breakfast, Lunch, Evening snacks, Dinner)
+
+FOOD & CAFETERIA:
+  - Central cafeteria
+  - Multiple food counters across campus
+  - Hostel mess (4 meals daily)
+  - Regular menu: North Indian, South Indian, Chinese
+  - Snack stalls and tea counters
+  - Clean dining areas with safe drinking water
+
+TRANSPORT:
+  - University-run bus service for day scholars
+  - Covers Indore city and nearby towns (Ujjain, Depalpur, Dewas)
+  - Planned morning and evening routes
+  - Annual fee: INR 15,000 (within Indore) / INR 17,000 (outside Indore)
+  - Parking for two-wheelers and cars on campus
+
+SPORTS & RECREATION:
+  - Sports fields / Playgrounds (students say playground is "huge")
+  - Modern gymnasium (gym)
+  - Recreational zones
+  - Sports complex
+
+HEALTH & WELLNESS:
+  - On-campus health centre with doctor and nursing staff
+  - Treatment for minor illnesses and routine check-ups
+  - Annual health camps for students and staff
+  - Ambulance service for emergencies
+  - Counselling sessions and stress management programs
+  - Yoga and wellness activities
+
+OTHER CAMPUS FEATURES:
+  - Wi-Fi enabled campus (eco-friendly)
+  - Auditorium
+  - Cafeteria and canteen
+  - Digital library
+  - Research centres
+  - Cultural event spaces
+
+--------------------------------------------------------------------------------
+SECTION 13: PLACEMENTS
+--------------------------------------------------------------------------------
+
+PLACEMENT CELL:
+  - Training and Placement Cell (T&P Cell)
+  - Focus on enhancing employability skills of students
+  - Prepares students for corporate world
+  - Conducts training programs, mock interviews, resume workshops
+
+PLACEMENT STATISTICS (NIRF 2024 Data):
+  - Median UG Package: INR 3,20,000 per annum (~3.2 LPA)
+  - Median PG Package: INR 4,00,000 per annum (~4 LPA)
+  - Average Package (general claim): INR 3 – 5.30 LPA
+  - Highest Package (claimed): INR 72 Lakhs per annum
+  - Placement Percentage: Above 70%
+
+STUDENT REVIEWS ON PLACEMENTS (B.Pharm):
+  - Placement %: ~60% in some departments
+  - Highest Package (B.Pharm batch): 8 LPA
+  - Lowest Package: 4.5 LPA
+  - Internship rate: ~70%
+
+PLACEMENT ACTIVITIES:
+  - Campus drives by top companies
+  - Industry visits
+  - Skill development certifications
+  - Industry tie-ups for real-world projects
+  - AI-ML specialization in partnership with HCL Tech
+
+TOP RECRUITING COMPANIES:
+  IT/Tech: IBM, Infosys, Wipro, Cognizant, Capgemini, HCL Technologies, TCS,
+           HCL, Amazon, Virtusa, Tech Mahindra, Syntel, Zensar Technologies,
+           Collabera Technologies
+  Finance/Banking: HSBC, Axis Bank
+  Pharma: Lupin, Torrent Pharma, Abbott Healthcare Pvt. Ltd., Mankind, Cipla
+  Others: Volvo Eicher, John Deere, TATA, Flipkart, Jabong.com (Myntra),
+          Infosys, Zenith
+
+--------------------------------------------------------------------------------
+SECTION 14: STUDENT LIFE & EXTRACURRICULAR
+--------------------------------------------------------------------------------
+
+CLUBS & COMMITTEES:
+  - Student Welfare Committee
+  - Interceptor Club (under Mechanical Engineering students)
+  - Various department clubs
+
+CULTURAL EVENTS:
+  - All major festivals celebrated on campus
+  - Annual Cultural Fest / Fests organized regularly
+  - Students describe campus life as vibrant and enthusiastic
+
+SPORTS:
+  - Gymnasium
+  - Sports fields (large playground)
+  - Various sports activities
+
+ACADEMIC EVENTS:
+  - Workshops (Nanotechnology, Entrepreneurship, etc.)
+  - Industrial visits
+  - Hackathons
+  - National Academic Expos participation
+  - Guest lectures by industry experts
+
+GENERAL STUDENT EXPERIENCE (from reviews):
+  - Classes conducted regularly on schedule
+  - Attendance is mandatory (penalty for shortage)
+  - Faculty described as mostly cooperative (mixed reviews – 50/50 as per some)
+  - Campus is clean, well-maintained, and green
+  - Average GPA of students: ~9.2 (as per one student)
+  - Passing percentage is good
+
+--------------------------------------------------------------------------------
+SECTION 15: FREQUENTLY ASKED QUESTIONS (FAQ DATA)
+--------------------------------------------------------------------------------
+
+Q: What is Oriental University?
+A: Oriental University (OU) is a State Private University located in Indore, Madhya Pradesh, established in 2011 by the Devi Shakuntala Thakral Charitable Foundation. It is the first self-financed private university in Indore, approved by UGC, AICTE, PCI, BCI, NCTE, and recognized by AIU, MPPURC, and ISO certified.
+
+Q: Where is Oriental University located?
+A: Gate No. 1, Sanwer Road, Jakhya, Opposite Revati Range, Indore, Madhya Pradesh – 453555. It is approximately 15 km from Indore city centre, 12 km from Indore Junction Railway Station, and 13 km from Indore Airport.
+
+Q: When was Oriental University established?
+A: 2011.
+
+Q: Who is the owner/founder of Oriental University?
+A: Dr. K. L. Thakral, under the Devi Shakuntala Thakral Charitable Foundation.
+
+Q: Is Oriental University UGC approved?
+A: Yes. Oriental University is approved by UGC, AICTE, PCI, BCI, NCTE, and ISO certified.
+
+Q: What is the NAAC grade of Oriental University?
+A: Oriental University has NAAC A+ Accreditation (as per recent 2025-26 data).
+
+Q: What is the ranking of Oriental University?
+A: IIRF 2024: State Rank 2, Zone Rank 2, National Rank 36. India Today 2024: Rank 2 in Indore, Rank 6 in MP, National Rank 58.
+
+Q: What courses does Oriental University offer?
+A: 151+ courses at UG, PG, Diploma, and PhD levels in Engineering, Management, Law, Pharmacy, Science, Computer Applications, Agriculture, Education, Commerce, Arts, Journalism, Library Science, Design, Social Work, and Paramedical fields.
+
+Q: What is the B.Tech fee at Oriental University?
+A: B.Tech fee is INR 45,000 – 90,000 per year depending on specialization. Total 4-year fee: INR 1.80 Lakhs – 3.63 Lakhs. CSE/AI-ML is the most expensive at ~INR 75,000/year (Total INR 3 Lakhs).
+
+Q: What entrance exams are accepted for B.Tech?
+A: JEE Main. Eligibility: 10+2 with PCM subjects, minimum 45% marks.
+
+Q: What is the MBA fee at Oriental University?
+A: INR 42,000 – 90,000 per year. Total: INR 84,000 – 1.80 Lakhs for 2 years. Entrance: CAT or MAT.
+
+Q: Does Oriental University have hostel facilities?
+A: Yes. Separate hostels for boys and girls within the campus. Capacity ~1,500 students. Rooms available in triple, double, and single occupancy. Fee: INR 65,000 – 75,000 per year. Hostel mess provides 4 meals a day.
+
+Q: What are the hostel fees?
+A: INR 65,000 – 75,000 per year. Triple-sharing is the most economical at ~INR 67,000/year.
+
+Q: Is there transport facility from Indore city?
+A: Yes. University buses cover Indore city and nearby areas. Annual fee: INR 15,000 (within Indore) and INR 17,000 (for routes like Ujjain, Depalpur, Dewas).
+
+Q: What scholarships does Oriental University offer?
+A: OU-ASPIRE Merit-Based Scholarship, Sports Quota Scholarship, Merit-cum-Means Minority Scholarship, COVID Warriors Scholarship, Single Parent Scholarship, and Government of MP scholarships for OBC/SC/ST students. Total scholarship pool: INR 6 Crores.
+
+Q: What is the OU-ASPIRE scholarship?
+A: A merit-based annual tuition fee rebate applicable for the full program duration. Based on Class 12 percentage. Early applicants (Round I) with 70%+ get maximum discount. Additional 5% rebate for girl child, EWS, PWD, BPL, single parent, national players, etc.
+
+Q: What is the placement percentage at Oriental University?
+A: Over 70%. Median UG package (NIRF 2024): INR 3.2 LPA. Median PG package: INR 4 LPA. Highest package claimed: INR 72 LPA.
+
+Q: Which companies recruit from Oriental University?
+A: IBM, Infosys, Wipro, TCS, Cognizant, Capgemini, HCL Technologies, Amazon, Virtusa, Tech Mahindra, HSBC, Lupin, Torrent Pharma, Axis Bank, TATA, Flipkart, Syntel, Zensar, Collabera, Volvo Eicher, John Deere, and many more.
+
+Q: Does Oriental University have a library?
+A: Yes. Central library with ~42,000 books, 35,000+ titles, print journals, online databases (IEEE, EBSCO, Manupatra), automated system, and Wi-Fi-enabled reading areas.
+
+Q: Is Wi-Fi available on campus?
+A: Yes, Wi-Fi is available on campus. Note: In hostels, Wi-Fi is primarily available on the ground/first floor. Classroom buildings have better Wi-Fi access.
+
+Q: What is the campus size of Oriental University?
+A: 77 acres.
+
+Q: How many students are enrolled at Oriental University?
+A: Approximately 3,450 students.
+
+Q: How many faculty members does Oriental University have?
+A: 200+ faculty members. Student-to-faculty ratio is approximately 1:30.
+
+Q: Does Oriental University offer lateral entry admission?
+A: Yes. Lateral entry available for B.Tech-LE (for Diploma holders entering 2nd year) and B.Pharm-LE (for Diploma in Pharmacy holders).
+
+Q: What documents are needed for admission?
+A: 10th and 12th marksheets (2 photocopies), graduation marksheet (for PG), transfer/migration certificate, valid National ID (Aadhaar/PAN/Voter ID/Driving License), entrance exam scorecard, category certificate (if applicable), passport photos.
+
+Q: How to apply to Oriental University?
+A: Online at oui.edu.in or admission.oui.edu.in. Fill Common Application Form, submit documents, appear for counselling. Admissions usually open in March each year.
+
+Q: What is the contact number for Oriental University admissions?
+A: 8828912891.
+
+Q: What is the official website of Oriental University?
+A: https://oui.edu.in | Admissions: https://admission.oui.edu.in
+
+Q: Does Oriental University offer Ph.D. programs?
+A: Yes. Ph.D. programs available in multiple disciplines. Duration: 3+ years. Total fee: INR 3.03 Lakhs. DET (Doctoral Entrance Test) required unless UGC-NET/GATE/SLET/GPAT qualified.
+
+Q: What is the B.Sc. Forensic Science fee?
+A: Total INR 1.23 Lakhs (3 years).
+
+Q: What is the B.Sc. Radiology fee?
+A: Total INR 4.83 Lakhs (3 years).
+
+Q: Does Oriental University offer B.Des (Design) program?
+A: Yes. B.Des is offered in multiple specializations. The university has specialized studios for design and animation courses.
+
+Q: Is BCA with AI available at Oriental University?
+A: Yes. BCA with Artificial Intelligence & Data Analytics (AIDA) specialization is offered.
+
+Q: What is the refund policy of Oriental University?
+A: UGC 5-tier refund policy: 95% (if withdrawn 15-30 days before last admission date), 90% (<15 days before), 80% (up to 15 days after), 50% (16-30 days after), 0% (beyond 30 days after).
+
+Q: Is there a gym at Oriental University?
+A: Yes. Modern gymnasium available on campus for students.
+
+Q: Are there sports facilities?
+A: Yes. Sports fields, large playground, gymnasium, and sports complex available.
+
+Q: Does Oriental University celebrate cultural festivals?
+A: Yes. All major festivals are celebrated on campus. Regular cultural fests, events, and clubs are active.
+
+Q: What is the nearest railway station to Oriental University?
+A: Indore Junction Railway Station, approximately 12 km away.
+
+Q: What is the nearest airport to Oriental University?
+A: Indore Airport (Devi Ahilya Bai Holkar Airport), approximately 13 km away.
+
+Q: Does Oriental University offer B.Ed. program?
+A: Yes. B.Ed. (2-year full-time/part-time) is available. NCTE approved. Total fee: INR 92,500 – 1.40 Lakhs. Also BA B.Ed. (4-year integrated) is available.
+
+Q: What B.Tech specializations are available?
+A: CSE, CSE with AI-ML (with HCL Tech), CSE with Data Science, CSE with Cyber Security, IT, ECE, Electrical Engineering, Electrical Vehicle Technology, Civil Engineering, Mechanical Engineering, and more.
+
+Q: Does Oriental University have a BJMC program?
+A: Yes. BJMC (Bachelor of Journalism & Mass Communication) is a 3-year program (6 semesters). Eligibility: 10+2 in any stream with 50% marks.
+
+Q: What MBA specializations are available?
+A: Finance, HR, Marketing, Data Analytics & Data Visualization, Financial Markets, Investment Banking, Global Business, Logistics & Supply Chain Management, Fintech.
+
+Q: What is the health facility like at Oriental University?
+A: On-campus health centre with doctor, nursing staff, ambulance service, annual health camps, counselling sessions, yoga and wellness programs, and stress management support.
+
+Q: Is attendance compulsory at Oriental University?
+A: Yes. Attendance is mandatory. Students with shortage of attendance are penalized (fined by authorities).
+
+Q: What is the average GPA of students at Oriental University?
+A: As per student reviews, passing percentage is good and average GPA is approximately 9.2.
+
+Q: Who designed the Oriental University campus?
+A: M/S Hafeez Contractors, Mumbai – one of the most eminent construction companies in India.
+
+Q: Is Oriental University the first private university in Indore?
+A: Yes. It is the first self-financed private university in Indore, established in 2011.
+
+Q: Is Oriental University ISO certified?
+A: Yes. ISO 9001:2008 certified.
+
+Q: What is the total number of courses at Oriental University?
+A: 151+ courses across UG, PG, Diploma, and PhD levels.
+
+--------------------------------------------------------------------------------
+SECTION 16: CONTACT INFORMATION
+--------------------------------------------------------------------------------
+
+Official Website: https://oui.edu.in
+Admission Portal: https://admission.oui.edu.in
+Admission Helpline: 8828912891
+Address: Gate No. 1, Sanwer Road, Jakhya, Opposite Revati Range,
+         Indore, Madhya Pradesh – 453555, India
+Nearest Landmark: Opposite Revati Range (Rewati Range), Sanwer Road
+Nearest Metro/City Area: ~15 km from Indore city centre
+Nearest Railway: Indore Junction (12 km)
+Nearest Airport: Devi Ahilya Bai Holkar Airport, Indore (13 km)
+
+--------------------------------------------------------------------------------
+SECTION 17: KEY FACTS QUICK REFERENCE
+--------------------------------------------------------------------------------
+
+| Parameter                  | Details                                    |
+|----------------------------|--------------------------------------------|
+| Established                | 2011                                       |
+| Type                       | State Private University                   |
+| Campus Size                | 77 Acres                                   |
+| Total Courses              | 151+                                       |
+| Students                   | ~3,450                                     |
+| Faculty                    | 200+                                       |
+| Student:Faculty Ratio      | 1:30                                       |
+| Class Size                 | ~30 students                               |
+| Hostel Capacity            | ~1,500 students                            |
+| Library Books              | ~42,000 books, 35,000+ titles              |
+| Scholarship Pool           | INR 6 Crores per year                      |
+| Placement %                | 70%+ (claimed)                             |
+| Median UG Package          | INR 3.2 LPA (NIRF 2024)                    |
+| Median PG Package          | INR 4 LPA (NIRF 2024)                      |
+| Highest Package            | INR 72 LPA (claimed)                       |
+| B.Tech Fee (CSE)           | INR 75,000/year | Total INR 3 Lakhs         |
+| MBA Fee                    | INR 42,000 – 90,000/year                  |
+| Hostel Fee                 | INR 65,000 – 75,000/year                  |
+| Transport Fee (Indore)     | INR 15,000/year                            |
+| IIRF Rank (2024)           | State 2, Zone 2, National 36               |
+| India Today Rank (2024)    | Rank 2 in Indore, Rank 6 in MP            |
+| NAAC Grade                 | A+                                         |
+| ISO Certification          | ISO 9001:2008                              |
+| Approvals                  | UGC, AICTE, PCI, BCI, NCTE, AIU, MPPURC  |
+| Admission Helpline         | 8828912891                                 |
+| Official Website           | https://oui.edu.in                         |
+
+================================================================================
+END OF FILE
+Data compiled from: CollegeDunia, Careers360, Shiksha, CollegeBatch, Vedantu,
+CollegeDekho, CollegeBatch, GetMyUni, and other education portals.
+Note: Some fee/placement figures may vary slightly year to year.
+Always verify critical data from the official website: https://oui.edu.in
+================================================================================
